@@ -1,0 +1,10 @@
+<div class="list-container">
+  <h2>Dynamic List</h2>
+  <input type="text"  [(ngModel)]="searchText" placeholder="Search Items...">
+
+  <ul>
+    @for(item of items | dynamicFilter: searchText; track item.id ){
+      <li appColorHoverDirective [hoverColor]="'#ffeaa7'">{{item.name}}</li>
+    }
+  </ul>
+</div>
