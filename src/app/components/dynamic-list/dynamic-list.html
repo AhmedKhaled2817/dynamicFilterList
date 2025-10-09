@@ -4,7 +4,7 @@
 
   <ul>
     @for(item of items | dynamicFilter: searchText; track item.id ){
-      <li appColorHoverDirective [hoverColor]="'#ffeaa7'">{{item.name}}</li>
+      <li appColorHoverDirective [hoverColor]="'#ffeaa7'" [isActive]="searchText.trim().length > 0">{{item.name}}</li>
     }
   </ul>
 </div>
